@@ -17,6 +17,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1267-count-servers-that-communicate](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -116,6 +117,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1096-brace-expansion-ii](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -458,6 +460,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/ashutoshgupta-8199/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
